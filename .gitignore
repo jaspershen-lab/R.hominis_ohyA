@@ -1,0 +1,50 @@
+# Raw tabular and binary data
+*.xlsx
+*.xls
+*.xlsb
+*.csv
+*.rds
+*.RDS
+*.rda
+*.RData
+*.rdb
+*.rdx
+*.sas7bdat
+
+# Sequence data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+
+# Images, documents, and generated artifacts
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+*.pptx
+*.docx
+*.zip
+
+# Analysis output directories
+**/results/
+**/results_*/
+**/outputs/
+WB_results/
+raw_data/
+data/
+
+# Local R and operating-system files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+
+# Preserve repository manifests
+!manuscript_code/*.tsv
+!manuscript_code/figure_scripts/*.tsv
