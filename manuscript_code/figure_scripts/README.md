@@ -1,7 +1,7 @@
-# Figure-specific R entry points
+# Figure-specific analysis scripts
 
-This directory provides one executable R script for each reproducible manuscript panel. Each entry point documents its inputs, method, dependencies, and primary output directory. The underlying analysis implementation remains in the corresponding omics directory so that there is only one maintained version of each statistical workflow.
+This directory contains convenience entry points for the subset of manuscript-related analyses that has currently been organized.
 
-Combined panels Figure 7e-f and Supplementary Figure 7e-f each use one entry script. Figure 7a is a sampling overview rather than a statistical output. Figure 6 panels without traceable per-mouse input tables are not reconstructed.
+These scripts are part of a larger, ongoing project and do not represent the complete study or final code release. Additional analyses and documentation will be added in future updates.
 
-See [`figure_script_manifest.tsv`](figure_script_manifest.tsv) for the complete mapping.
+The current script mapping is listed in [`figure_script_manifest.tsv`](figure_script_manifest.tsv).
