@@ -1,6 +1,4 @@
-# R. hominis ohyA mouse multi-omics analysis
-
-This repository contains the R code used to reproduce the mouse multi-omics analyses associated with the manuscript. Raw data and generated results are intentionally excluded from the repository at this stage.
+# R. hominis-ohyA-Project
 
 ## Repository layout
 
