@@ -10,6 +10,9 @@
 *.rdb
 *.rdx
 *.sas7bdat
+*.vcf
+*.vcf.gz
+*.treefile
 
 # Sequence data
 *.fastq
@@ -38,6 +41,7 @@
 WB_results/
 raw_data/
 data/
+Human_cohort/**/*.txt
 
 # Local R and operating-system files
 .Rhistory

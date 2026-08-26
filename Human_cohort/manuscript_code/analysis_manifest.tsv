@@ -1,0 +1,5 @@
+figure	analysis_id	status	script	panels	primary_output	notes
+Figure 1	figure_1	ready	figure_scripts/figure_1_cohort_abundance.R	1c-1d	Human_cohort/results/figure_1/	Five-cohort occurrence and abundance analyses
+Figure 2	figure_2	ready	figure_scripts/figure_2_snp_trait_associations.R	2a-2i	Human_cohort/results/figure_2/	SNP associations, enrichment, prediction, phylogeny, and phenotype comparisons
+Figure 3	figure_3	missing_input	figure_scripts/figure_3_snp_metabolite_associations.R	3a-3d	Human_cohort/results/figure_3/	Fig3a_metabolite and SNP.xlsx is not present in the imported directory
+Figure 4	figure_4	ready	figure_scripts/figure_4_dgbs_analysis.R	4b-4g	Human_cohort/results/figure_4/	Figure 4a is a schematic and has no statistical R output
